@@ -9,8 +9,8 @@ pip install "git+https://github.com/jwwangchn/cocoapi-aitod.git#subdirectory=ait
 ```
 
 ## Training process
-Before start training, modify parameters in directory /configs to set the dataset path.
-We recommend 2 gpus for VisDrone, 3 or 4 gpus for AI-TODV2.
+Before start training, modify parameters in directory ./configs to set the dataset path.
+We recommend 2 gpus for VisDrone, 3 or 4 gpus for AI-TODv2.
 
 1. Stage 1
 ```
